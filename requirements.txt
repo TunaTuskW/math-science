@@ -1,0 +1,23 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core Math & Scientific Computing
+numpy
+pandas
+scipy
+statsmodels
+pydantic>=2.0.0
+
+# Statistical & Regime Models
+scikit-learn==1.6.1
+hmmlearn
+arch
+joblib
+
+# Reinforcement Learning
+stable-baselines3>=2.0.0
+gymnasium>=0.29.0
+shimmy>=1.0.0
+
+# Historical OHLCV Market Data (for offline training & backtesting)
+yfinance
+pyarrow

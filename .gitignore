@@ -1,0 +1,31 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+auth.json
+*secret*
+*credential*
+
+# Local runtime & crawled/cached data
+data/
+logs/
+reports/
+*.parquet
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python / OS / Tooling
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.DS_Store
+**/.DS_Store
+.agents/
+.codegraph/
