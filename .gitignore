@@ -9,11 +9,9 @@ auth.json
 *secret*
 *credential*
 
-# Local runtime & crawled/cached data
-data/
+# Local runtime logs & SQLite databases (Parquet/CSV/JSON datasets tracked on training-data branch)
 logs/
-reports/
-*.parquet
+data/logs/
 *.db
 *.db-journal
 *.db-wal

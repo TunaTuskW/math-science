@@ -1,0 +1,23 @@
+{
+    "summary": {
+        "initial_capital": 10000.0,
+        "final_equity": 11382.49,
+        "total_return_pct": 13.82,
+        "spx_buy_and_hold_return_pct": 42.5,
+        "alpha_vs_spx": -28.67,
+        "sharpe_ratio": 0.67,
+        "sortino_ratio": 0.83,
+        "max_drawdown_pct": 3.0,
+        "active_win_rate_pct": 67.37,
+        "profit_factor": 1.28,
+        "total_trades": 527,
+        "total_slippage_fees": 731.67,
+        "circuit_breaker_trips": 0,
+        "conviction_blocks": 1186,
+        "total_bars_evaluated": 4861,
+        "start_time": "2024-03-13 16:30:00",
+        "end_time": "2026-12-23 20:30:00",
+        "diagnostic_alerts_count": 0
+    },
+    "diagnostic_alerts": []
+}
